@@ -19,6 +19,6 @@
   },
   "devDependencies": {
     "@bufbuild/protoc-gen-es": "2.17.0",
-    "tsx": "4.23.15"
+    "tsx": "4.23.16"
   }
 }
