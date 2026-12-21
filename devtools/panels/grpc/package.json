@@ -50,7 +50,7 @@
     "jest-environment-jsdom": "30.5.2",
     "postcss": "8.5.35",
     "postcss-loader": "8.2.2",
-    "rimraf": "6.1.5",
+    "rimraf": "6.1.6",
     "style-loader": "4.0.0",
     "swc-loader": "0.2.7",
     "tailwindcss": "4.3.3",
