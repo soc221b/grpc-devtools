@@ -15,6 +15,6 @@
     "swc-loader": "0.2.7",
     "typescript": "7.1.2",
     "webpack": "5.114.4",
-    "webpack-cli": "7.0.3"
+    "webpack-cli": "7.3.4"
   }
 }
